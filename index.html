@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Bacha ❤️ Happy Valentine's Day</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- Animated Background -->
+<div class="bg"></div>
+<div class="aurora"></div>
+<div class="stars"></div>
+<div class="floating-particles"></div>
+
+<!-- Music -->
+<audio id="bgMusic" autoplay loop>
+  <source src="song.mp3" type="audio/mp3">
+</audio>
+
+<!-- Music Toggle -->
+<button class="music-toggle" onclick="toggleMusic()">
+  <span id="musicIcon">🎵</span>
+</button>
+
+<!-- Main Container -->
+<div class="app">
+
+<!-- Hero Section with Animation -->
+<section class="hero">
+  <div class="heart-icon pulse">💝</div>
+  <h1 class="glow">Rakhi ❤️ Pravesh</h1>
+  <p class="type"></p>
+  <div class="scroll-indicator">
+    <span>Scroll Down</span>
+    <div class="arrow">↓</div>
+  </div>
+</section>
+
+<!-- Love Counter -->
+<section class="glass love-counter">
+  <h2>⏰ Our Love Has Been Growing For</h2>
+  <div class="counter-display">
+    <div class="counter-item">
+      <span id="days" class="number">0</span>
+      <span class="label">Days</span>
+    </div>
+    <div class="counter-item">
+      <span id="hours" class="number">0</span>
+      <span class="label">Hours</span>
+    </div>
+    <div class="counter-item">
+      <span id="minutes" class="number">0</span>
+      <span class="label">Minutes</span>
+    </div>
+    <div class="counter-item">
+      <span id="seconds" class="number">0</span>
+      <span class="label">Seconds</span>
+    </div>
+  </div>
+</section>
+
+<!-- Interactive Love Notes -->
+<section class="glass">
+  <h2>💌 Reasons Why I Love You</h2>
+  <div class="love-reasons">
+    <div class="reason-card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="reason-icon">😊</div>
+          <p>Tap Me</p>
+        </div>
+        <div class="card-back">
+          <p>Your smile lights up my entire world</p>
+        </div>
+      </div>
+    </div>
+    <div class="reason-card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="reason-icon">🥰</div>
+          <p>Tap Me</p>
+        </div>
+        <div class="card-back">
+          <p>You make every day feel like magic</p>
+        </div>
+      </div>
+    </div>
+    <div class="reason-card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="reason-icon">💕</div>
+          <p>Tap Me</p>
+        </div>
+        <div class="card-back">
+          <p>Your laugh is my favorite sound</p>
+        </div>
+      </div>
+    </div>
+    <div class="reason-card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="reason-icon">🌟</div>
+          <p>Tap Me</p>
+        </div>
+        <div class="card-back">
+          <p>You are my dreams come true</p>
+        </div>
+      </div>
+    </div>
+    <div class="reason-card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="reason-icon">✨</div>
+          <p>Tap Me</p>
+        </div>
+        <div class="card-back">
+          <p>You complete me in every way</p>
+        </div>
+      </div>
+    </div>
+    <div class="reason-card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="reason-icon">🎀</div>
+          <p>Tap Me</p>
+        </div>
+        <div class="card-back">
+          <p>Being with you is my happy place</p>
+        </div>
+      </div>
+    </div>
+       <div class="reason-card" onclick="flipCard(this)">
+      <div class="card-inner">
+        <div class="card-front">
+          <div class="reason-icon">🎀</div>
+          <p>Tap Me(very Important❤️)</p>
+        </div>
+        <div class="card-back">
+          <p>Babu ab maaf kar do pls and pls meri pahli wala bacha lauta do muje😢 </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Photo Gallery with Hover Effects -->
+<section class="glass">
+  <h2>📸 Our Beautiful Memories Together</h2>
+  <div class="gallery">
+    <div class="photo-frame">
+      <img src="images/pic1.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Forever in my heart 💖</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic2.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Happy U 🥰</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic3.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>You & Me Always 💕</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic4.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Beautiful us ✨</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic5.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>You look so sexy 🔥😍</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic6.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Our first Dandia 💃🪩</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic7.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Our masti moments 😂❤️</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic8.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Your favorite pic 📸💕Mine too</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic9.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Movie date with you 🎬🍿</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic10.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Our amazing trip 🗺️✈️</p>
+      </div>
+    </div>
+    <div class="photo-frame">
+      <img src="images/pic11.jpg" alt="Our Memory">
+      <div class="photo-overlay">
+        <p>Our prom fit 👗🤵✨</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Animated Timeline -->
+<section class="glass">
+  <h2>⏳ Our Beautiful Journey Together</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-icon">💌</div>
+      <div class="timeline-content">
+        <h3>First Chat</h3>
+        <p>When our story began...</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">😊</div>
+      <div class="timeline-content">
+        <h3>First Call</h3>
+        <p>Your voice stole my heart</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">🥺</div>
+      <div class="timeline-content">
+        <h3>First Fight</h3>
+        <p>Making up was sweeter</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">😘</div>
+      <div class="timeline-content">
+        <h3>First Date</h3>
+        <p>Best day of my life</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">💖</div>
+      <div class="timeline-content">
+        <h3>First Hug</h3>
+        <p>Home is wherever you are</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-icon">♾️</div>
+      <div class="timeline-content">
+        <h3>Forever Together</h3>
+        <p>Our beautiful future awaits</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Love Letter -->
+<section class="glass letter-section">
+  <h2>💖 A Letter From My Heart To Yours</h2>
+  <div class="letter">
+    <p class="letter-greeting">My Dearest Bacha ❤️,</p>
+    <p>
+      In this chaotic world, you are my peace. <br>
+      In my darkest moments, you are my light. <br>
+      When I'm lost, you are my home. 🥺💘
+    </p>
+    <p>
+      Every day with you is a blessing I never knew I needed. <br>
+      Your smile heals me, your touch comforts me, <br>
+      and your love completes me in ways I never imagined possible.
+    </p>
+    <p>
+      I promise to love you more with each passing second, <br>
+      to hold you closer with each heartbeat, <br>
+      to cherish you deeper with every breath. ♾️
+    </p>
+    <p class="letter-closing">
+      Forever and Always Yours, <br>
+      <span class="signature">Pravesh 💕</span>
+    </p>
+  </div>
+</section>
+
+<!-- Interactive Quiz -->
+<section class="glass quiz-section">
+  <h2>💝 How Well Do You Know Us?</h2>
+  <div id="quizContainer">
+    <div class="quiz-question">
+      <p>Who is better Sports person between us </p>
+      <button onclick="revealAnswer(this, 'We Both are equal bhai (mai bhi state lavel hun bhai 😊')">Reveal Answer</button>
+      <div class="answer hidden"></div>
+    </div>
+    <div class="quiz-question">
+      <p>What's our special Moment</p>
+      <button onclick="revealAnswer(this, 'Every moment with you feels special 🎵💕')">Reveal Answer</button>
+      <div class="answer hidden"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Final Surprise Section -->
+<section class="glass center surprise-section">
+  <h2>🎁 One More Thing...</h2>
+  <p class="surprise-hint">There's something special waiting for you 👇</p>
+  
+  <button class="loveBtn" onclick="showSurprise()">
+    <span class="btn-text">Unlock My Heart</span>
+    <span class="btn-icon">🔐❤️</span>
+  </button>
+
+  <div id="surprise" class="hidden">
+    <div class="surprise-content">
+      <h1 class="proposal">💍 Will You Be Mine Valentine 💍</h1>
+      <p class="promise">
+        I promise to:<br>
+        Love you unconditionally ❤️<br>
+        Make you smile every day 😊<br>
+        Hold your hand through everything 🤝<br>
+        Be your forever person ♾️
+      </p>
+      <div class="surprise-buttons">
+        <button class="yes-btn" onclick="showYesResponse()">Yes! 💕</button>
+        <button class="no-btn" onmouseover="moveButton(this)">No</button>
+      </div>
+      <div id="yesResponse" class="hidden final-message">
+        <h2>🎉 YOU MADE ME THE HAPPIEST! 🎉</h2>
+        <p>I Love You Infinity and Beyond! 😍✨♾️</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Crafted with 💖 by Your Forever Love(Pravesh)</p>
+  <p class="footer-date">Valentine's Day 2026</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
